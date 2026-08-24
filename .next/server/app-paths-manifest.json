@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/alerts/[section]/page": "app/alerts/[section]/page.js",
+  "/autoresponder/[section]/page": "app/autoresponder/[section]/page.js",
+  "/inventory/[section]/page": "app/inventory/[section]/page.js",
+  "/moneyback/[section]/page": "app/moneyback/[section]/page.js",
+  "/marketplace/[platform]/[section]/page": "app/marketplace/[platform]/[section]/page.js",
+  "/ppc/[section]/page": "app/ppc/[section]/page.js",
+  "/profit/[section]/page": "app/profit/[section]/page.js",
+  "/settings/[section]/page": "app/settings/[section]/page.js"
+}

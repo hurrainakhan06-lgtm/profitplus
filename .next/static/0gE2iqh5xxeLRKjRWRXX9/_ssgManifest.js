@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Falerts\u002F[section]","\u002Fautoresponder\u002F[section]","\u002Finventory\u002F[section]","\u002Fmarketplace\u002F[platform]\u002F[section]","\u002Fmoneyback\u002F[section]","\u002Fppc\u002F[section]","\u002Fprofit\u002F[section]","\u002Fsettings\u002F[section]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
